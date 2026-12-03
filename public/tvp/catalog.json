@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-03T17:58:28+08:00",
+  "updated": "2026-12-03T21:08:35+08:00",
   "base": "https://stefli.github.io/wechat/tvp/",
   "topics": [
+    {
+      "slug": "ecc-bitcoin-security",
+      "title": "椭圆曲线与比特币安全求证",
+      "date": "2026-12-03",
+      "cover_a": "ecc-bitcoin-security/cover_A.jpg",
+      "cover_b": "ecc-bitcoin-security/cover_B.jpg",
+      "publish": "ecc-bitcoin-security/PUBLISH.md",
+      "copy_page": "ecc-bitcoin-security/",
+      "note": "求证片 · 官方未宣布攻破 · 链上搬家不能证明失窃 · 云阳旁白 · 真2K · B主推",
+      "updated": "2026-12-03",
+      "video_2k": "https://github.com/stefli/wechat/releases/download/tvp-ecc-bitcoin-security/ecc_bitcoin_security_2k.mp4",
+      "release": "https://github.com/stefli/wechat/releases/tag/tvp-ecc-bitcoin-security",
+      "voice": "云阳旁白（edge-tts 云阳）",
+      "video_bytes": 21253456,
+      "video_sha256": "bf74df1c05363e6679dd9d41bc6857daee2b40c5dc2ea6da17285da40c928881",
+      "video_duration": 50.102
+    },
     {
       "slug": "gemini-4-live",
       "title": "谷歌 Gemini 4 Live：边听边译七十多语",
