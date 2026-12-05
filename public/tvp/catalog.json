@@ -1,7 +1,41 @@
 {
-  "updated": "2026-12-04T08:45:43+08:00",
+  "updated": "2026-12-05T19:40:50+08:00",
   "base": "https://stefli.github.io/wechat/tvp/",
   "topics": [
+    {
+      "slug": "higurashi-haru-122b",
+      "title": "Haru 122B 边听边说还能抢话",
+      "date": "2026-12-05",
+      "cover_a": "higurashi-haru-122b/cover_A.jpg",
+      "cover_b": "higurashi-haru-122b/cover_B.jpg",
+      "publish": "higurashi-haru-122b/PUBLISH.md",
+      "copy_page": "higurashi-haru-122b/",
+      "note": "全双工语音预览 · Apache 2.0 · 云阳旁白 · 真2K · B主推",
+      "updated": "2026-12-05",
+      "video_2k": "https://github.com/stefli/wechat/releases/download/tvp-higurashi-haru-122b/higurashi_haru_122b_2k.mp4",
+      "release": "https://github.com/stefli/wechat/releases/tag/tvp-higurashi-haru-122b",
+      "voice": "云阳旁白（edge-tts 云阳）",
+      "video_bytes": 4772146,
+      "video_sha256": "72332046ebdf3df1436b12c1c8e2bdaa6da94bcdaa0e22a8faace99dea1c33b7",
+      "video_duration": 48.83
+    },
+    {
+      "slug": "qwen4-35b-a3b",
+      "title": "通义 Qwen4 35B 单卡也能跑多模态",
+      "date": "2026-12-05",
+      "cover_a": "qwen4-35b-a3b/cover_A.jpg",
+      "cover_b": "qwen4-35b-a3b/cover_B.jpg",
+      "publish": "qwen4-35b-a3b/PUBLISH.md",
+      "copy_page": "qwen4-35b-a3b/",
+      "note": "开源多模态 · 发布日联署演示 · 云阳旁白 · 真2K · B主推",
+      "updated": "2026-12-05",
+      "video_2k": "https://github.com/stefli/wechat/releases/download/tvp-qwen4-35b-a3b/qwen4_35b_a3b_2k.mp4",
+      "release": "https://github.com/stefli/wechat/releases/tag/tvp-qwen4-35b-a3b",
+      "voice": "云阳旁白（edge-tts 云阳）",
+      "video_bytes": 42822910,
+      "video_sha256": "75318fa09505f35810fbde245a12c868295ce0c8debaa816c584c03ac30b4f25",
+      "video_duration": 47.486
+    },
     {
       "slug": "minimax-m4",
       "title": "MiniMax M4 用代码做出成片",
