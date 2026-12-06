@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-05T19:40:50+08:00",
+  "updated": "2026-12-06T22:59:36+08:00",
   "base": "https://stefli.github.io/wechat/tvp/",
   "topics": [
+    {
+      "slug": "galbot-robopser",
+      "title": "Galbot RoboPSer 真机转笔连转十几分钟",
+      "date": "2026-12-06",
+      "cover_a": "galbot-robopser/cover_A.jpg",
+      "cover_b": "galbot-robopser/cover_B.jpg",
+      "publish": "galbot-robopser/PUBLISH.md",
+      "copy_page": "galbot-robopser/",
+      "note": "灵巧手研究演示 · 云阳旁白 · 真2K · B主推",
+      "updated": "2026-12-06",
+      "video_2k": "https://github.com/stefli/wechat/releases/download/tvp-galbot-robopser/galbot_robopser_2k.mp4",
+      "release": "https://github.com/stefli/wechat/releases/tag/tvp-galbot-robopser",
+      "voice": "云阳旁白（edge-tts 云阳）",
+      "video_bytes": 26855918,
+      "video_sha256": "ec80076f9d2288f4c85c9e4aaa4facdc9804f7759cc34d3e598d41027c3b6c95",
+      "video_duration": 44.822
+    },
     {
       "slug": "higurashi-haru-122b",
       "title": "Haru 122B 边听边说还能抢话",
