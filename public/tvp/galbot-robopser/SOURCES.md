@@ -1,6 +1,6 @@
 # SOURCES · galbot-robopser
 
-本片未做独立实验室实测；视口素材来自官方/项目页授权演示视频。
+本片未做独立实验室实测；视口素材来自官方/项目页公开演示视频（未见书面转载许可）。
 
 ## Primary
 - Official X @GalbotRobotics launch post: https://x.com/GalbotRobotics/status/2128899884032155882

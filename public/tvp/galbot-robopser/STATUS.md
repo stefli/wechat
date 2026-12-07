@@ -19,3 +19,19 @@
 - Release: https://github.com/stefli/wechat/releases/tag/tvp-galbot-robopser
 - Asset: https://github.com/stefli/wechat/releases/download/tvp-galbot-robopser/galbot_robopser_2k.mp4
 - SHA256: `ec80076f9d2288f4c85c9e4aaa4facdc9804f7759cc34d3e598d41027c3b6c95`
+
+
+## TVP-18 remake checklist (2026-12-07)
+- [x] Beats 01–06 `.viewport-source` credit on screen
+- [x] Beat 07 `.cta-source` under 科技快播
+- [x] pagecam height calc(100% - 78px)
+- [x] PUBLISH A/B/C source lines (非官方/未获品牌授权)
+- [x] SOURCES: 公开官方演示，未见书面转载许可（无假「已获授权」）
+- [x] VO / narrative / BGM reused (not regenerated)
+
+## Measured (post-render · TVP-18)
+- SHA256: `6944f1aebf56a63139cdae08fa1b011c9092fc6abb86bdece5b87f525fefeee0`
+- Size: 25854850 B
+- I: -16.08 LUFS
+- TP: -1.51 dBTP
+- Loudness pass: True
