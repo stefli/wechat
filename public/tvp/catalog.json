@@ -1,7 +1,41 @@
 {
-  "updated": "2026-12-11T09:32:25+08:00",
+  "updated": "2026-12-12T16:31:53+08:00",
   "base": "https://stefli.github.io/wechat/tvp/",
   "topics": [
+    {
+      "slug": "gpt-6-3-astra",
+      "title": "OpenAI GPT-6.3 Astra 听球声也能重建轨迹",
+      "date": "2026-12-12",
+      "cover_a": "gpt-6-3-astra/cover_A.jpg",
+      "cover_b": "gpt-6-3-astra/cover_B.jpg",
+      "publish": "gpt-6-3-astra/PUBLISH.md",
+      "copy_page": "gpt-6-3-astra/",
+      "note": "旗舰模型 · 云阳旁白 · 真2K · B主推 · §十署名",
+      "updated": "2026-12-12",
+      "video_2k": "https://github.com/stefli/wechat/releases/download/tvp-gpt-6-3-astra/gpt_6_3_astra_2k.mp4",
+      "release": "https://github.com/stefli/wechat/releases/tag/tvp-gpt-6-3-astra",
+      "voice": "云阳旁白（edge-tts 云阳）",
+      "video_bytes": 46026679,
+      "video_sha256": "5555bfe8c467eb3cd5188c375dff125528b96e64014b59d882dcd3ba320c0144",
+      "video_duration": 55.133
+    },
+    {
+      "slug": "galaxea-g0-7",
+      "title": "Galaxea G0.7 双臂把纸板折成礼盒",
+      "date": "2026-12-12",
+      "cover_a": "galaxea-g0-7/cover_A.jpg",
+      "cover_b": "galaxea-g0-7/cover_B.jpg",
+      "publish": "galaxea-g0-7/PUBLISH.md",
+      "copy_page": "galaxea-g0-7/",
+      "note": "具身操作 · 云阳旁白 · 真2K · B主推 · §十署名",
+      "updated": "2026-12-12",
+      "video_2k": "https://github.com/stefli/wechat/releases/download/tvp-galaxea-g0-7/galaxea_g0_7_2k.mp4",
+      "release": "https://github.com/stefli/wechat/releases/tag/tvp-galaxea-g0-7",
+      "voice": "云阳旁白（edge-tts 云阳）",
+      "video_bytes": 20823981,
+      "video_sha256": "077e15779f88c241b5a1f6da1c7b2e0b753c8762a54f91a00c547a1fef03e45b",
+      "video_duration": 48.033
+    },
     {
       "slug": "gemini-transcribe-1",
       "title": "Gemini Transcribe 1 吵电话也能跟得上",
